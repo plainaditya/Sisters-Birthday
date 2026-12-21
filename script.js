@@ -120,10 +120,33 @@ document.addEventListener('DOMContentLoaded', () => {
   initComfortCards();
   initScrollReveal();
 
-  // Wire Gift Gate unwrap -> also starts music cleanly on user gesture
+  // Attempt immediate autoplay as soon as site opens; fallback to first interaction if browser blocks autoplay
+  let autoplayHandled = false;
+  const unlockEvents = ['pointerdown', 'touchstart', 'click', 'keydown'];
+
+  function detachUnlock() {
+    autoplayHandled = true;
+    unlockEvents.forEach((evt) => document.removeEventListener(evt, tryAutoStart, true));
+  }
+
+  function tryAutoStart(e) {
+    if (autoplayHandled) return;
+    if (e && e.target && e.target.closest && e.target.closest('#mini-music-btn, #vinyl-play-btn')) {
+      detachUnlock();
+      return;
+    }
+    musicCtrl.play().then((started) => {
+      if (started) detachUnlock();
+    });
+  }
+
+  tryAutoStart();
+  unlockEvents.forEach((evt) => document.addEventListener(evt, tryAutoStart, true));
+
+  // Unwrap still ensures playback starts if not already playing
   const unwrapBtn = document.getElementById('unwrap-btn');
   unwrapBtn.addEventListener('click', () => {
-    musicCtrl.play();
+    if (!autoplayHandled) tryAutoStart();
   });
 
   document.getElementById('confetti-btn').addEventListener('click', () => {
@@ -371,9 +394,20 @@ function initVinylPlayer() {
 
   return {
     play: () => {
-      if (audio.paused) {
-        audio.play().then(() => syncUI(true)).catch(() => {});
+      if (!audio.paused) {
+        syncUI(true);
+        return Promise.resolve(true);
       }
+      return audio
+        .play()
+        .then(() => {
+          syncUI(true);
+          return true;
+        })
+        .catch(() => {
+          syncUI(false);
+          return false;
+        });
     },
   };
 }

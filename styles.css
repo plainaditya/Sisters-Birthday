@@ -698,6 +698,46 @@ body.theme-upside-down .gradient-name {
   text-align: center;
 }
 
+.st-hawkins-banner {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 46, 76, 0.45);
+  box-shadow: 0 16px 42px rgba(255, 46, 76, 0.24);
+}
+
+.st-hawkins-banner img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.st-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgba(12, 5, 12, 0.85) 100%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 14px 18px;
+  pointer-events: none;
+}
+
+.st-banner-badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(20, 8, 14, 0.78);
+  border: 1px solid rgba(255, 77, 109, 0.55);
+  color: #ffd6de;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
 .st-message-display {
   min-height: 44px;
   font-family: var(--font-display);
