@@ -3,15 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mui Phui • Chapter 18</title>
-  <meta name="description" content="A handcrafted 18th birthday universe for Aishwarya 'Mui Phui' Singh." />
+  <title>Mui Phui • Chapter XVIII</title>
+  <meta name="description" content="A handcrafted 18th birthday keepsake for Aishwarya 'Mui Phui' Singh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Happy 18th Birthday, Mui Phui!" />
+  <meta property="og:description" content="Open your Chapter XVIII birthday gift — music, Hawkins lights wall, memories & secrets inside." />
+  <meta property="og:image" content="./assets/photos/main-birthday.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0d0812" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23160c1f'/%3E%3Cpath d='M32 10l4.8 17.2L54 32l-17.2 4.8L32 54l-4.8-17.2L10 32l17.2-4.8L32 10z' fill='%23ffe2a4'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600;1,700&family=Libre+Baskerville:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="theme-dream">
-  <!-- Film grain + ambient aurora + pointer glow -->
+<body class="theme-dream gate-locked">
+  <!-- Ambient aurora mesh, film grain, pointer glow & scroll hairline -->
   <div class="aurora-bg" aria-hidden="true">
     <span class="aurora-orb orb-1"></span>
     <span class="aurora-orb orb-2"></span>
@@ -19,21 +26,19 @@
   </div>
   <div class="film-grain" aria-hidden="true"></div>
   <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
-
-  <!-- Reading progress hairline -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Sparkle / Upside-Down spores + Confetti / Fireworks canvases -->
+  <!-- Particle & confetti canvases -->
   <canvas id="bg-particles" aria-hidden="true"></canvas>
   <canvas id="confetti-canvas" aria-hidden="true"></canvas>
 
-  <!-- Hidden audio element for Billie Eilish - Birds of a Feather -->
+  <!-- Soundtrack: Billie Eilish - Birds of a Feather -->
   <audio id="bg-music" preload="auto" autoplay loop>
     <source src="./assets/audio/birds-of-a-feather.mp3" type="audio/mpeg" />
   </audio>
 
   <!-- ======================================================================
-       STAGE 0: LUXURY VELVET KEEPSAKE GIFT GATE
+       STAGE 0: VELVET KEEPSAKE GIFT GATE
        ====================================================================== -->
   <div id="gift-gate" class="gift-gate" role="dialog" aria-modal="true" aria-label="Birthday Gift Unwrap">
     <div class="gate-spotlight" aria-hidden="true"></div>
@@ -44,13 +49,10 @@
         <span class="mono-line"></span>
       </div>
 
-      <h1 class="gate-title">
-        For <em>Mui Phui</em>
-      </h1>
-      <p class="gate-subtitle">Aishwarya Singh &mdash; a keepsake built for your 18th birthday.</p>
+      <h1 class="gate-title">For <em>Mui Phui</em></h1>
+      <p class="gate-subtitle">Aishwarya Singh &mdash; a keepsake crafted for your 18th birthday.</p>
 
-      <!-- Live Countdown -->
-      <div class="countdown-box" id="countdown-box">
+      <div class="countdown-box">
         <div class="countdown-label" id="countdown-label">Counting down to Midnight</div>
         <div class="countdown-grid" id="countdown-grid">
           <div class="cd-unit"><span id="cd-hours">00</span><small>HRS</small></div>
@@ -61,33 +63,32 @@
         </div>
       </div>
 
-      <!-- Detailed 3D Keepsake Box -->
       <button id="unwrap-btn" class="gift-box-btn" aria-label="Unwrap your 18th birthday gift">
-        <div class="gift-halo" aria-hidden="true"></div>
-        <div class="gift-box" id="gift-box">
-          <div class="gift-lid">
-            <div class="gift-bow">
+        <span class="gift-halo" aria-hidden="true"></span>
+        <span class="gift-box">
+          <span class="gift-lid">
+            <span class="gift-bow">
               <span class="bow-loop left"></span>
               <span class="bow-loop right"></span>
               <span class="bow-tail left"></span>
               <span class="bow-tail right"></span>
               <span class="bow-knot"></span>
-            </div>
-            <div class="ribbon-h"></div>
-            <div class="lid-sheen"></div>
-          </div>
-          <div class="gift-body">
-            <div class="ribbon-v"></div>
-            <div class="gift-body-shade"></div>
-            <div class="gift-tag">
+            </span>
+            <span class="ribbon-h"></span>
+            <span class="lid-sheen"></span>
+          </span>
+          <span class="gift-body">
+            <span class="ribbon-v"></span>
+            <span class="gift-body-shade"></span>
+            <span class="gift-tag">
               <span class="tag-hole"></span>
               <span class="tag-to">For Mui Phui</span>
               <strong>18</strong>
-            </div>
-          </div>
-        </div>
+            </span>
+          </span>
+        </span>
         <span class="unwrap-cta">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4L12 2z"/>
           </svg>
           Unwrap Your Gift
@@ -102,9 +103,9 @@
   </div>
 
   <!-- ======================================================================
-       FLOATING GLASS NAVIGATION BAR
+       FLOATING GLASS TOPBAR
        ====================================================================== -->
-  <header class="topbar" id="topbar">
+  <header class="topbar">
     <a href="#hero" class="brand-pill">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z"/>
@@ -113,7 +114,7 @@
       <em class="brand-badge">18</em>
     </a>
 
-    <nav class="topbar-nav" aria-label="Section shortcuts">
+    <nav class="topbar-nav" aria-label="Primary sections">
       <a href="#stranger-things" data-section="stranger-things">Hawkins</a>
       <a href="#cake-section" data-section="cake-section">Cake</a>
       <a href="#vinyl-section" data-section="vinyl-section">Song</a>
@@ -132,13 +133,13 @@
         </span>
         <span id="mini-music-text">Play</span>
       </button>
-      <button id="upside-down-btn" class="pill-btn pill-st" title="Toggle Stranger Things Upside Down Mode">
+      <button id="upside-down-btn" class="pill-btn pill-st" title="Toggle Stranger Things Upside Down mode">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z"/>
         </svg>
         <span id="st-btn-label">Upside Down</span>
       </button>
-      <button id="confetti-btn" class="pill-btn pill-icon" title="Launch Celebration Confetti" aria-label="Pop confetti">
+      <button id="confetti-btn" class="pill-btn pill-icon" title="Launch confetti" aria-label="Pop confetti">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
           <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M18.4 5.6l-2.2 2.2M7.8 16.2l-2.2 2.2"/>
         </svg>
@@ -146,16 +147,16 @@
     </div>
   </header>
 
-  <main id="main-content">
+  <main>
     <!-- ====================================================================
-         SECTION 1: EDITORIAL HERO & SCRAPBOOK PHOTO STACK
+         SECTION 1: EDITORIAL HERO & SCRAPBOOK STACK
          ==================================================================== -->
     <section class="hero-section" id="hero">
       <div class="hero-container">
         <div class="hero-text reveal is-visible">
           <div class="hero-kicker">
             <span class="kicker-dot"></span>
-            <span>CHAPTER 18 &bull; DECEMBER 22, 2026</span>
+            <span>CHAPTER XVIII &bull; DECEMBER 22, 2026</span>
           </div>
 
           <h1 class="hero-title">
@@ -181,48 +182,33 @@
           </div>
 
           <div class="hero-stats">
-            <div class="stat-item">
-              <strong>18</strong>
-              <span>Golden Chapter</span>
-            </div>
+            <div class="stat-item"><strong>18</strong><span>Golden Chapter</span></div>
             <div class="stat-divider"></div>
-            <div class="stat-item">
-              <strong>12</strong>
-              <span>Saved Moments</span>
-            </div>
+            <div class="stat-item"><strong>12</strong><span>Saved Moments</span></div>
             <div class="stat-divider"></div>
-            <div class="stat-item">
-              <strong>&infin;</strong>
-              <span>Sibling Chaos</span>
-            </div>
+            <div class="stat-item"><strong>&infin;</strong><span>Sibling Chaos</span></div>
           </div>
         </div>
 
         <div class="hero-photo-stage reveal is-visible" id="hero-stage">
-          <!-- Soft peek Polaroids behind main birthday photo -->
           <div class="stack-card stack-back-left" aria-hidden="true">
-            <img src="./assets/photos/solo-hearts.jpg" alt="" />
+            <img src="./assets/photos/solo-hearts.jpg" alt="" decoding="async" />
           </div>
           <div class="stack-card stack-back-right" aria-hidden="true">
-            <img src="./assets/photos/cute-glasses.jpg" alt="" />
+            <img src="./assets/photos/cute-glasses.jpg" alt="" decoding="async" />
           </div>
 
-          <div class="floating-badge badge-top">
-            <span class="dot-gold"></span> Turning 18
-          </div>
-          <div class="floating-badge badge-bottom">
-            <span class="dot-rose"></span> Birthday Icon
-          </div>
+          <div class="floating-badge badge-top"><span class="dot-gold"></span> Turning 18</div>
+          <div class="floating-badge badge-bottom"><span class="dot-rose"></span> Birthday Icon</div>
 
-          <!-- Main Birthday Hero Polaroid -->
           <div class="hero-polaroid" id="hero-polaroid">
-            <div class="washi-tape tape-gold" aria-hidden="true"></div>
+            <span class="washi-tape tape-gold" aria-hidden="true"></span>
             <div class="polaroid-frame main-frame">
               <div class="photo-vignette">
-                <img src="./assets/photos/main-birthday.jpg" alt="Mui Phui wearing a pink heart hoodie and Happy Birthday party hat" />
+                <img src="./assets/photos/main-birthday.jpg" alt="Mui Phui wearing a pink heart hoodie and Happy Birthday party hat" loading="eager" fetchpriority="high" />
               </div>
               <div class="polaroid-caption">
-                <span class="handwriting">The Birthday Queen &#127881;</span>
+                <span class="handwriting">The Birthday Queen</span>
                 <small>Happy 18th, Mui Phui</small>
               </div>
             </div>
@@ -230,7 +216,6 @@
         </div>
       </div>
 
-      <!-- Subtle Editorial Marquee Ribbon -->
       <div class="marquee-wrap" aria-hidden="true">
         <div class="marquee-track">
           <span>Aishwarya Singh</span><i>&#10022;</i>
@@ -252,9 +237,9 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 2: CINEMATIC STRANGER THINGS / HAWKINS SHOWCASE
+         SECTION 2: STRANGER THINGS / HAWKINS SHOWCASE
          ==================================================================== -->
-    <section class="st-wall-section reveal" id="stranger-things">
+    <section class="section-divided reveal" id="stranger-things">
       <div class="section-header">
         <span class="eyebrow">Hawkins Transmission &bull; 1986 &times; 2026</span>
         <h2 class="st-show-title">
@@ -265,9 +250,9 @@
         <p>A special signal blinking straight through the Upside Down for Mui Phui.</p>
       </div>
 
-      <div class="st-wall-card">
+      <div class="surface-card st-wall-card">
         <div class="st-hawkins-banner">
-          <img src="./assets/photos/stranger-things-hawkins.jpg" alt="Stranger Things Welcome to Hawkins crimson sky artwork" />
+          <img src="./assets/photos/stranger-things-hawkins.jpg" alt="Stranger Things Welcome to Hawkins crimson sky artwork" decoding="async" />
           <div class="st-lightning-flash" aria-hidden="true"></div>
           <div class="st-banner-overlay">
             <span class="st-banner-badge">HAWKINS, INDIANA &bull; MUI PHUI&rsquo;S FAVORITE</span>
@@ -276,15 +261,12 @@
         </div>
 
         <div class="st-wallpaper">
-          <div class="st-signal-header">
-            <span class="rec-dot"></span>
-            <span>ALPHABET WALL SIGNAL</span>
-          </div>
+          <div class="st-signal-header"><span class="rec-dot"></span><span>ALPHABET WALL SIGNAL</span></div>
           <div class="st-message-display" id="st-message-display" aria-live="polite"></div>
           <div class="st-lights-grid" id="st-lights-grid"></div>
         </div>
 
-        <div class="st-controls">
+        <div class="btn-row">
           <button id="replay-lights-btn" class="btn-secondary">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>
@@ -304,16 +286,16 @@
     <!-- ====================================================================
          SECTION 3: BOUTIQUE 3-TIER 18TH BIRTHDAY CAKE
          ==================================================================== -->
-    <section class="cake-section reveal" id="cake-section">
+    <section class="section-divided reveal" id="cake-section">
       <div class="section-header">
         <span class="eyebrow">Make a Wish</span>
         <h2>Blow Out Your 18th Candles</h2>
         <p id="cake-instruction">Tap any flickering flame directly, or blow them all out at once.</p>
       </div>
 
-      <div class="cake-stage" id="cake-stage">
-        <div class="cake-ambient-glow" id="cake-ambient-glow" aria-hidden="true"></div>
-        <div class="cake-wrapper" id="cake-wrapper">
+      <div class="surface-card cake-stage" id="cake-stage">
+        <div class="cake-ambient-glow" aria-hidden="true"></div>
+        <div class="cake-wrapper">
           <div class="cake-topper-18"><span>18</span></div>
           <div class="candles-row" id="candles-row"></div>
 
@@ -335,14 +317,14 @@
           <div class="cake-plate-shadow"></div>
         </div>
 
-        <div class="cake-actions">
+        <div class="btn-row">
           <button id="blow-candles-btn" class="btn-primary">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/>
             </svg>
             Blow Out Candles
           </button>
-          <button id="mic-blow-btn" class="btn-ghost" title="Use your microphone to blow out the candles">
+          <button id="mic-blow-btn" class="btn-ghost" title="Use microphone to blow out candles">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/>
             </svg>
@@ -352,23 +334,24 @@
         </div>
 
         <div id="wish-granted-banner" class="wish-granted" hidden>
-          <strong>Happy 18th Birthday, Mui Phui!</strong> May every quiet wish you just made turn real this year. &#10024;
+          <strong>Happy 18th Birthday, Mui Phui!</strong> May every quiet wish you just made turn real this year.
         </div>
       </div>
     </section>
 
     <!-- ====================================================================
-         SECTION 4: AUDIOPHILE VINYL TURNTABLE (BIRDS OF A FEATHER)
+         SECTION 4: WALNUT & BRASS VINYL TURNTABLE
          ==================================================================== -->
-    <section class="vinyl-section reveal" id="vinyl-section">
+    <section class="section-divided reveal" id="vinyl-section">
       <div class="section-header">
         <span class="eyebrow">The Soundtrack</span>
         <h2>Birds of a Feather</h2>
-        <p>Her favorite Billie Eilish track, spinning on repeat for Chapter 18.</p>
+        <p>Her favorite Billie Eilish track, spinning on repeat for Chapter XVIII.</p>
       </div>
 
-      <div class="turntable-card">
-        <div class="turntable-deck">
+      <div class="surface-card turntable-card">
+        <div class="turntable-deck" id="turntable-deck">
+          <div class="platter-glow" aria-hidden="true"></div>
           <div class="deck-status">
             <span class="onair-dot" id="onair-dot"></span>
             <span id="deck-status-text">STANDBY</span>
@@ -378,7 +361,7 @@
               <div class="vinyl-grooves"></div>
               <div class="vinyl-sheen"></div>
               <div class="vinyl-label">
-                <img src="./assets/photos/solo-hearts.jpg" alt="Mui Phui album art" />
+                <img src="./assets/photos/solo-hearts.jpg" alt="Mui Phui album art" decoding="async" />
               </div>
               <div class="vinyl-spindle"></div>
             </div>
@@ -393,13 +376,10 @@
         <div class="turntable-info">
           <div class="track-top-row">
             <span class="track-tag">SIDE A &bull; TRACK 01</span>
-            <div class="audio-eq" id="audio-eq" aria-hidden="true">
-              <i></i><i></i><i></i><i></i><i></i>
-            </div>
+            <div class="audio-eq" id="audio-eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
           </div>
           <h3>Birds of a Feather</h3>
           <p class="artist-name">Billie Eilish &mdash; Dedicated to Aishwarya &ldquo;Mui Phui&rdquo; Singh</p>
-
           <p class="lyric-whisper" id="lyric-whisper">&ldquo;Birds of a feather, we should stick together&hellip;&rdquo;</p>
 
           <div class="audio-progress-wrap">
@@ -409,9 +389,7 @@
           </div>
 
           <div class="turntable-controls">
-            <button id="vinyl-play-btn" class="btn-primary">
-              <span id="vinyl-play-label">Spin Record</span>
-            </button>
+            <button id="vinyl-play-btn" class="btn-primary"><span id="vinyl-play-label">Spin Record</span></button>
             <div class="volume-wrap">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
                 <path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a9 9 0 0 1 0 14"/>
@@ -426,23 +404,23 @@
     <!-- ====================================================================
          SECTION 5: FORENSIC COMPARISON SLIDER
          ==================================================================== -->
-    <section class="comparison-section reveal" id="comparison-section">
+    <section class="section-divided reveal" id="comparison-section">
       <div class="section-header">
         <span class="eyebrow">Classified Sibling Research</span>
         <h2>Spot the Difference</h2>
-        <p>Slide left &amp; right to review Exhibit A vs. Exhibit B.</p>
+        <p>Slide left &amp; right to compare Exhibit A vs. Exhibit B.</p>
       </div>
 
-      <div class="comparison-card">
+      <div class="surface-card comparison-card">
         <div class="exhibit-meta">
           <span>CASE #18-MP</span>
-          <span id="dna-verdict" class="dna-verdict">50 / 50 &mdash; WAIT A SECOND &#128514;</span>
+          <span id="dna-verdict" class="dna-verdict">WAIT A SECOND&hellip; HOLD EVERYTHING &#128514;</span>
         </div>
 
-        <div class="compare-stage" id="compare-stage">
-          <img src="./assets/photos/compare-twin.jpg" alt="Side profile twin comparison" class="compare-img base-img" draggable="false" />
+        <div class="compare-stage">
+          <img src="./assets/photos/compare-twin.jpg" alt="Side profile twin comparison" class="compare-img" draggable="false" decoding="async" />
           <div class="compare-overlay" id="compare-overlay">
-            <img src="./assets/photos/compare-mui-phui.jpg" alt="Mui Phui side profile" class="compare-img top-img" draggable="false" />
+            <img src="./assets/photos/compare-mui-phui.jpg" alt="Mui Phui side profile" class="compare-img" draggable="false" decoding="async" />
           </div>
           <span class="compare-label left">Exhibit A &bull; Mui Phui</span>
           <span class="compare-label right">Exhibit B &bull; Twin</span>
@@ -473,27 +451,32 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 6: REMEMBER YOUR BEST FRIEND PIGGY?
+         SECTION 6: BEST FRIEND PIGGY THROWBACK
          ==================================================================== -->
-    <section class="piggy-section reveal" id="piggy-section">
-      <div class="piggy-card">
+    <section class="section-divided reveal" id="piggy-section">
+      <div class="surface-card piggy-card">
         <div class="piggy-media-wrap">
-          <div class="washi-tape tape-rose" aria-hidden="true"></div>
+          <span class="washi-tape tape-rose" aria-hidden="true"></span>
           <div class="piggy-polaroid">
-            <img src="./assets/photos/bff-piggy.jpg" alt="Video call screenshot — Remember your best friend Piggy?" />
+            <img src="./assets/photos/bff-piggy.jpg" alt="Video call screenshot — Remember your best friend Piggy?" decoding="async" />
             <div class="piggy-hearts-layer" id="piggy-hearts-layer" aria-hidden="true"></div>
             <span class="piggy-stamp">VIDEO CALL ARCHIVE</span>
           </div>
         </div>
         <div class="piggy-copy">
           <span class="eyebrow">Irreplaceable Throwback</span>
-          <h2>Remember your best friend <em>Piggy</em>? &#128055;</h2>
+          <h2>Remember your best friend <em>Piggy</em>?</h2>
           <p>
             Some friendships belong in the Louvre, and some mid-call screenshots are simply
             too iconic to ever let expire.
           </p>
           <div class="piggy-action-row">
-            <button id="oink-btn" class="btn-secondary">Send a Piggy Boop</button>
+            <button id="oink-btn" class="btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+              Send a Piggy Boop
+            </button>
             <span class="oink-counter" id="oink-counter"></span>
           </div>
         </div>
@@ -501,20 +484,20 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 7: POLAROID SCRAPBOOK WALL & FILTERS
+         SECTION 7: POLAROID WALL & FILTERS
          ==================================================================== -->
-    <section class="gallery-section reveal" id="gallery-section">
+    <section class="section-divided reveal" id="gallery-section">
       <div class="section-header">
         <span class="eyebrow">Memory Archive</span>
         <h2>The Polaroid Wall</h2>
         <p>Pinned snapshots from home, festivals, and core memories. Tap any frame to zoom.</p>
       </div>
 
-      <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Filter memories">
-        <button class="filter-chip active" data-filter="all">All Moments</button>
-        <button class="filter-chip" data-filter="mom">With Kuchu Puchu</button>
-        <button class="filter-chip" data-filter="squad">Squad &amp; Festive</button>
-        <button class="filter-chip" data-filter="solo">Mui Phui</button>
+      <div class="gallery-filters" role="group" aria-label="Filter memories">
+        <button class="filter-chip active" data-filter="all" aria-pressed="true">All Moments</button>
+        <button class="filter-chip" data-filter="mom" aria-pressed="false">With Kuchu Puchu</button>
+        <button class="filter-chip" data-filter="squad" aria-pressed="false">Squad &amp; Festive</button>
+        <button class="filter-chip" data-filter="solo" aria-pressed="false">Mui Phui</button>
       </div>
 
       <div class="polaroid-grid" id="polaroid-grid"></div>
@@ -523,14 +506,13 @@
     <!-- ====================================================================
          SECTION 8: HEIRLOOM MOM CARD & WAX-SEAL LETTER
          ==================================================================== -->
-    <section class="letter-section reveal" id="letter-section">
+    <section class="section-divided reveal" id="letter-section">
       <div class="section-header">
         <span class="eyebrow">Straight From Home</span>
         <h2>Letters for Your 18th Year</h2>
       </div>
 
-      <!-- Mom (Kuchu Puchu)'s Gilded Blessing Card -->
-      <div class="mom-wish-card">
+      <div class="surface-card mom-wish-card">
         <svg class="corner-flourish tl" width="38" height="38" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
           <path d="M4 36V14C4 8.5 8.5 4 14 4h22"/><path d="M10 30V16c0-3.3 2.7-6 6-6h14"/>
         </svg>
@@ -542,11 +524,10 @@
         <p>No matter how tall or grown-up 18 makes you feel, you will always be Mom&rsquo;s favorite little heart.</p>
       </div>
 
-      <!-- Wax-Seal Linen Envelope + Multi-Page Parchment Letter -->
-      <div class="envelope-stage" id="envelope-stage">
+      <div class="envelope-stage">
         <div class="envelope-closed" id="envelope-closed">
           <div class="env-flap-bg" aria-hidden="true"></div>
-          <div class="env-flap-front" id="env-flap-front" aria-hidden="true"></div>
+          <div class="env-flap-front" aria-hidden="true"></div>
           <div class="env-body">
             <span class="env-eyebrow">HAND-DELIVERED &bull; PRIVATE</span>
             <p class="env-to">For <em>Mui Phui</em></p>
@@ -574,38 +555,55 @@
     </section>
 
     <!-- ====================================================================
-         SECTION 9: ROBLOX ARTIFACT, MASON WISH JAR & SECRET ENVELOPES
+         SECTION 9: GOLDEN SCRATCH TICKET, ROBLOX, WISH JAR & SECRET VAULT
          ==================================================================== -->
-    <section class="secrets-section reveal" id="secrets-section">
+    <section class="section-divided reveal" id="secrets-section">
       <div class="section-header">
         <span class="eyebrow">Siblings Only Clearance</span>
-        <h2>Inside Jokes, Wishes &amp; Vault</h2>
+        <h2>Golden Ticket, Jokes &amp; Vault</h2>
+      </div>
+
+      <!-- Interactive Metallic Scratch-Off Golden Ticket -->
+      <div class="surface-card ticket-card">
+        <div class="ticket-meta">
+          <span class="panel-tag">OFFICIAL PASS &bull; NO. 0018</span>
+          <h3>Scratch Your Birthday Golden Ticket</h3>
+          <p id="ticket-hint">Rub across the gold foil with your mouse or finger to reveal your gift pass.</p>
+        </div>
+        <div class="ticket-stage" id="ticket-stage">
+          <div class="ticket-prize">
+            <span class="ticket-kicker">ADMIT ONE &bull; VALID FOREVER</span>
+            <strong>Mui Phui&rsquo;s 18th Royal Pass</strong>
+            <p>1 Unlimited Momos / Caf&eacute; Treat + 24-Hour No-Roasting Immunity + Lifetime AirPods Backup Hotline</p>
+            <small>Issued by your Brother &bull; Non-transferable</small>
+          </div>
+          <canvas id="scratch-canvas" aria-label="Scratch off gold foil ticket"></canvas>
+        </div>
+        <button id="reset-ticket-btn" class="btn-ghost" hidden>Restore Gold Foil</button>
       </div>
 
       <div class="extras-grid">
         <!-- Roblox Achievement Card -->
-        <div class="feature-panel roblox-panel">
+        <div class="surface-card feature-panel">
           <div class="panel-tag">ACHIEVEMENT UNLOCKED &bull; RARE</div>
           <h3>The Roblox Hand-Sign</h3>
           <p>Forged by hand. Understood by exactly two legends.</p>
-          <button id="roblox-btn" class="roblox-art-btn" title="Tap for sibling GG!">
+          <button id="roblox-btn" class="roblox-art-btn" title="Tap for sibling GG">
             <span class="foil-shine" aria-hidden="true"></span>
-            <img src="./assets/photos/roblox-hands.png" alt="Hand-drawn Roblox R logo formed by two hands" />
+            <img src="./assets/photos/roblox-hands.png" alt="Hand-drawn Roblox R logo formed by two hands" decoding="async" />
           </button>
           <div id="roblox-toast" class="micro-toast" aria-live="polite">Tap the crest to claim your GG</div>
         </div>
 
         <!-- Mason Wish Jar -->
-        <div class="feature-panel jar-panel">
+        <div class="surface-card feature-panel">
           <div class="panel-tag">KEEPSAKE &bull; WISH JAR</div>
           <h3>Floating Star Wishes</h3>
           <p>Draw a promise for 18, or seal your own wish inside.</p>
-          <div class="wish-jar-visual" id="wish-jar-visual">
-            <div class="jar-lid">
-              <div class="jar-twine"></div>
-            </div>
+          <div class="wish-jar-visual">
+            <div class="jar-lid"><div class="jar-twine"></div></div>
             <div class="jar-neck"></div>
-            <div class="jar-glass" id="jar-glass">
+            <div class="jar-glass">
               <div class="jar-reflection" aria-hidden="true"></div>
               <div class="floating-stars" id="floating-stars"></div>
               <div class="rising-star" id="rising-star" aria-hidden="true">&#10022;</div>
@@ -632,6 +630,34 @@
       </div>
     </section>
   </main>
+
+  <!-- MOBILE FLOATING BOTTOM DOCK (<= 1020px) -->
+  <nav class="mobile-dock" aria-label="Quick section jump">
+    <a href="#stranger-things" data-section="stranger-things" aria-label="Hawkins">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z"/></svg>
+      <span>Hawkins</span>
+    </a>
+    <a href="#cake-section" data-section="cake-section" aria-label="Cake">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20h16v-6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v6zM12 12V7M12 4v.01"/></svg>
+      <span>Cake</span>
+    </a>
+    <a href="#vinyl-section" data-section="vinyl-section" aria-label="Song">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>
+      <span>Song</span>
+    </a>
+    <a href="#gallery-section" data-section="gallery-section" aria-label="Photos">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
+      <span>Photos</span>
+    </a>
+    <a href="#letter-section" data-section="letter-section" aria-label="Letter">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>Letter</span>
+    </a>
+    <a href="#secrets-section" data-section="secrets-section" aria-label="Vault">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span>Vault</span>
+    </a>
+  </nav>
 
   <!-- FULLSCREEN CINEMATIC LIGHTBOX -->
   <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo Viewer">
