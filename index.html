@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 18th Birthday, Mui Phui! ✨</title>
+  <meta name="description" content="A birthday universe made with love for Aishwarya 'Mui Phui' Singh turning 18." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dream">
+  <!-- Ambient Background Particles & Confetti Canvases -->
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hidden Audio Element for Billie Eilish - Birds of a Feather -->
+  <audio id="bg-music" preload="auto" loop>
+    <source src="./assets/audio/birds-of-a-feather.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- STAGE 0: WRAPPED GIFT & COUNTDOWN GATE -->
+  <div id="gift-gate" class="gift-gate" role="dialog" aria-modal="true" aria-label="Birthday Gift Unwrap">
+    <div class="gift-gate-inner">
+      <div class="gate-badge">✨ Dec 22 • Turning 18 ✨</div>
+      <h1 class="gate-title">A Special Gift for <span>Mui Phui</span></h1>
+      <p class="gate-subtitle">Aishwarya Singh, your 18th chapter awaits inside.</p>
+
+      <!-- Live Countdown Pill -->
+      <div class="countdown-box" id="countdown-box">
+        <div class="countdown-label" id="countdown-label">Counting down to your 18th Midnight</div>
+        <div class="countdown-grid" id="countdown-grid">
+          <div class="cd-unit"><span id="cd-hours">00</span><small>HRS</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit"><span id="cd-mins">00</span><small>MIN</small></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit"><span id="cd-secs">00</span><small>SEC</small></div>
+        </div>
+      </div>
+
+      <!-- Interactive 3D-style Gift Box -->
+      <button id="unwrap-btn" class="gift-box-btn" aria-label="Unwrap your birthday gift">
+        <div class="gift-box" id="gift-box">
+          <div class="gift-lid">
+            <div class="gift-bow">
+              <span class="bow-loop left"></span>
+              <span class="bow-loop right"></span>
+              <span class="bow-knot"></span>
+            </div>
+            <div class="ribbon-h"></div>
+          </div>
+          <div class="gift-body">
+            <div class="ribbon-v"></div>
+            <div class="gift-tag">
+              <span>To: Mui Phui</span>
+              <strong>18 🎂</strong>
+            </div>
+          </div>
+        </div>
+        <span class="unwrap-cta">Tap to Unwrap Your Surprise 🎁</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- FLOATING STICKY TOP BAR -->
+  <header class="topbar" id="topbar">
+    <div class="topbar-left">
+      <span class="brand-pill">✨ Mui Phui @ 18</span>
+    </div>
+    <nav class="topbar-nav" aria-label="Section shortcuts">
+      <a href="#cake-section">Cake</a>
+      <a href="#vinyl-section">Song</a>
+      <a href="#comparison-section">Twin Check</a>
+      <a href="#gallery-section">Photos</a>
+      <a href="#letter-section">Letter</a>
+      <a href="#secrets-section">Secrets</a>
+    </nav>
+    <div class="topbar-actions">
+      <button id="mini-music-btn" class="pill-btn" title="Play/Pause Birds of a Feather">
+        <span class="disc-dot" id="mini-disc-dot">🎵</span>
+        <span id="mini-music-text">Play Song</span>
+      </button>
+      <button id="upside-down-btn" class="pill-btn pill-st" title="Toggle Stranger Things Upside Down Mode">
+        🔦 <span id="st-btn-label">Upside Down</span>
+      </button>
+      <button id="confetti-btn" class="pill-btn" title="Pop Confetti!">🎉</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: HERO & MAIN BIRTHDAY PHOTO -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-text reveal">
+          <div class="age-pill">Chapter 18 • Official Adult Era Unlocked 👑</div>
+          <h1 class="hero-title">
+            Happy 18th Birthday,<br />
+            <span class="gradient-name">Mui Phui!</span>
+          </h1>
+          <p class="hero-fullname">Aishwarya Singh — the icon, the drama, the heart of our home.</p>
+          <p class="hero-desc">
+            From silly selfies with <strong>Kuchu Puchu</strong> to Durga Puja nights, Roblox laughs,
+            <em>Stranger Things</em> marathons, and screaming <em>Birds of a Feather</em> at full volume —
+            welcome to 18!
+          </p>
+          <div class="hero-cta-row">
+            <a href="#cake-section" class="btn-primary">Make an 18th Wish 🎂</a>
+            <a href="#letter-section" class="btn-ghost">Open Your Letter 💌</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-stage reveal">
+          <div class="floating-badge badge-top">🎈 Turning 18!</div>
+          <div class="floating-badge badge-bottom">💖 Pure Icon</div>
+          <div class="hero-polaroid" id="hero-polaroid">
+            <div class="polaroid-frame main-frame">
+              <img src="./assets/photos/main-birthday.jpg" alt="Mui Phui wearing a pink heart hoodie and Happy Birthday party hat" />
+              <div class="polaroid-caption">
+                <span class="handwriting">The Birthday Queen 🥳👑</span>
+                <small>Happy 18th, Mui Phui!</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: STRANGER THINGS FAIRY LIGHTS WALL -->
+    <section class="st-wall-section reveal" id="stranger-things">
+      <div class="section-header">
+        <span class="eyebrow">Hawkins Broadcast • For a True Stranger Things Fan</span>
+        <h2>Message From the Lights Wall 💡</h2>
+        <p>Watch Joyce's alphabet wall blink a special signal just for you.</p>
+      </div>
+      <div class="st-wall-card">
+        <div class="st-message-display" id="st-message-display" aria-live="polite"></div>
+        <div class="st-lights-grid" id="st-lights-grid"></div>
+        <div class="st-controls">
+          <button id="replay-lights-btn" class="btn-secondary">💡 Replay Signal</button>
+          <button id="toggle-ud-inline" class="btn-st-inline">🔦 Enter the Upside Down</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INTERACTIVE 18TH BIRTHDAY CAKE -->
+    <section class="cake-section reveal" id="cake-section">
+      <div class="section-header">
+        <span class="eyebrow">WishCupid Tradition</span>
+        <h2>Make Your 18th Wish & Blow the Candles 🎂</h2>
+        <p id="cake-instruction">Tap each flame or hit the button below to blow out all candles!</p>
+      </div>
+
+      <div class="cake-stage">
+        <div class="cake-wrapper" id="cake-wrapper">
+          <!-- Candle Row -->
+          <div class="candles-row" id="candles-row">
+            <!-- Generated by JS: 6 glowing candles + "18" sparkle topper -->
+          </div>
+          <!-- Number 18 Topper -->
+          <div class="cake-topper-18">18</div>
+          <!-- Cake Tiers -->
+          <div class="cake-tier tier-top">
+            <div class="frosting-drips"></div>
+          </div>
+          <div class="cake-tier tier-mid">
+            <div class="frosting-drips"></div>
+            <div class="cake-ribbon">MUI PHUI</div>
+          </div>
+          <div class="cake-tier tier-base">
+            <div class="frosting-drips"></div>
+          </div>
+          <div class="cake-plate"></div>
+        </div>
+
+        <div class="cake-actions">
+          <button id="blow-candles-btn" class="btn-primary">🌬️ Blow Out All Candles</button>
+          <button id="relight-candles-btn" class="btn-ghost" hidden>🕯️ Relight Candles</button>
+        </div>
+        <div id="wish-granted-banner" class="wish-granted" hidden>
+          ✨ <strong>Happy 18th Birthday, Mui Phui!</strong> May every single wish come true this year! 🎉
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: VINYL RECORD PLAYER (BIRDS OF A FEATHER) -->
+    <section class="vinyl-section reveal" id="vinyl-section">
+      <div class="section-header">
+        <span class="eyebrow">Your Soundtrack</span>
+        <h2>Now Spinning: Mui Phui's Anthem 🎶</h2>
+        <p><em>"Birds of a feather, we should stick together..."</em> — Billie Eilish</p>
+      </div>
+
+      <div class="turntable-card">
+        <div class="turntable-visual">
+          <div class="vinyl-disc" id="vinyl-disc">
+            <div class="vinyl-grooves"></div>
+            <div class="vinyl-label">
+              <img src="./assets/photos/solo-hearts.jpg" alt="Mui Phui album cover" />
+            </div>
+            <div class="vinyl-spindle"></div>
+          </div>
+          <div class="tonearm" id="tonearm" aria-hidden="true">
+            <div class="tonearm-base"></div>
+            <div class="tonearm-rod"></div>
+            <div class="tonearm-head"></div>
+          </div>
+        </div>
+
+        <div class="turntable-info">
+          <span class="track-tag">SIDE A • FAVORITE TRACK</span>
+          <h3>Birds of a Feather</h3>
+          <p class="artist-name">Billie Eilish • Dedicated to Aishwarya "Mui Phui" Singh</p>
+
+          <div class="audio-progress-wrap">
+            <span id="audio-current">0:00</span>
+            <input type="range" id="audio-seek" min="0" max="100" value="0" aria-label="Seek audio" />
+            <span id="audio-duration">0:00</span>
+          </div>
+
+          <div class="turntable-controls">
+            <button id="vinyl-play-btn" class="btn-primary">▶ Spin Record</button>
+            <div class="volume-wrap">
+              <span>🔊</span>
+              <input type="range" id="audio-volume" min="0" max="1" step="0.05" value="0.8" aria-label="Volume" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: INTERACTIVE COMPARISON SLIDE BLOCK -->
+    <section class="comparison-section reveal" id="comparison-section">
+      <div class="section-header">
+        <span class="eyebrow">Highly Classified Sibling Research</span>
+        <h2>Spot the Difference 🔍😂</h2>
+        <p>Drag the slider left & right to compare the side-profile legends.</p>
+      </div>
+
+      <div class="comparison-card">
+        <div class="compare-stage" id="compare-stage">
+          <!-- Bottom / Right image -->
+          <img src="./assets/photos/compare-twin.jpg" alt="Side profile twin comparison" class="compare-img base-img" draggable="false" />
+          <!-- Top / Left clipped image (horizontally flipped photo 2) -->
+          <div class="compare-overlay" id="compare-overlay">
+            <img src="./assets/photos/compare-mui-phui.jpg" alt="Mui Phui side profile" class="compare-img top-img" draggable="false" />
+          </div>
+          <!-- Labels -->
+          <span class="compare-label left">Mui Phui 😇</span>
+          <span class="compare-label right">Long-Lost Twin 🐴</span>
+          <!-- Handle -->
+          <div class="compare-divider" id="compare-divider">
+            <div class="compare-knob" aria-hidden="true">↔</div>
+          </div>
+          <input type="range" id="compare-range" class="compare-range" min="0" max="100" value="50" aria-label="Comparison slider" />
+        </div>
+
+        <div class="compare-presets">
+          <button class="chip-btn" data-pos="100">100% Mui Phui</button>
+          <button class="chip-btn active" data-pos="50">50 / 50 Blend 😂</button>
+          <button class="chip-btn" data-pos="0">100% Twin</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: REMEMBER YOUR BEST FRIEND PIGGY? -->
+    <section class="piggy-section reveal" id="piggy-section">
+      <div class="piggy-card">
+        <div class="piggy-media">
+          <img src="./assets/photos/bff-piggy.jpg" alt="Video call screenshot — Remember your best friend Piggy?" />
+        </div>
+        <div class="piggy-copy">
+          <span class="eyebrow">Throwback Video Call Archive</span>
+          <h2>Remember your best friend Piggy? 🐷💖</h2>
+          <p>
+            Some friendships deserve to be framed in a museum—and some video call screenshots
+            are far too legendary to ever delete!
+          </p>
+          <button id="oink-btn" class="btn-secondary">🐷 Send a Piggy Boop!</button>
+          <span class="oink-counter" id="oink-counter"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: POLAROID MEMORY GALLERY -->
+    <section class="gallery-section reveal" id="gallery-section">
+      <div class="section-header">
+        <span class="eyebrow">Captured Moments</span>
+        <h2>Mui Phui's Polaroid Wall 📸</h2>
+        <p>Click any photo to zoom in and relive the memory.</p>
+      </div>
+
+      <div class="polaroid-grid" id="polaroid-grid">
+        <!-- Populated by script.js for clean lightbox wiring -->
+      </div>
+    </section>
+
+    <!-- SECTION 8: MOM'S WISH + MULTI-PAGE BIRTHDAY LETTER -->
+    <section class="letter-section reveal" id="letter-section">
+      <div class="section-header">
+        <span class="eyebrow">Straight From the Heart</span>
+        <h2>Words You Deserve at 18 💌</h2>
+      </div>
+
+      <!-- Mom (Kuchu Puchu)'s Special Wish Card -->
+      <div class="mom-wish-card">
+        <div class="mom-heart">💐</div>
+        <div class="mom-wish-content">
+          <span class="mom-from">Special Birthday Blessing from Mom (<strong>Kuchu Puchu</strong>)</span>
+          <blockquote>“Meri pyaari cutie pie” 💖</blockquote>
+          <p>Always Mom's little sunshine, no matter how grown-up 18 makes you look.</p>
+        </div>
+      </div>
+
+      <!-- Wax-Seal Interactive Multi-Page Letter -->
+      <div class="envelope-stage" id="envelope-stage">
+        <div class="envelope-closed" id="envelope-closed">
+          <div class="env-flap"></div>
+          <div class="env-body">
+            <p class="env-to">For: <span>Mui Phui</span> (Aishwarya Singh)</p>
+            <p class="env-sub">From: Your Brother</p>
+            <button id="open-letter-btn" class="wax-seal-btn" aria-label="Break wax seal to read letter">
+              <span class="wax-seal">18</span>
+              <span class="seal-hint">Tap the wax seal to open</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="parchment-letter" id="parchment-letter" hidden>
+          <div class="letter-top-meta">
+            <span>📜 Chapter 18 • Birthday Letter</span>
+            <span id="letter-page-indicator">Page 1 of 3</span>
+          </div>
+          <div class="letter-body" id="letter-body"></div>
+          <div class="letter-nav">
+            <button id="letter-prev" class="btn-ghost" disabled>← Previous</button>
+            <button id="letter-next" class="btn-primary">Next Page →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: ROBLOX INSIDE JOKE, SECRET COMFORT CARDS & WISH JAR -->
+    <section class="secrets-section reveal" id="secrets-section">
+      <div class="section-header">
+        <span class="eyebrow">Siblings Only Zone</span>
+        <h2>Inside Jokes, Secret Cards & Wish Jar ✨</h2>
+      </div>
+
+      <div class="extras-grid">
+        <!-- Roblox Inside Joke Card -->
+        <div class="feature-panel roblox-panel">
+          <div class="panel-tag">🎮 Brother × Sister Inside Joke</div>
+          <h3>The Official Roblox Hand-Sign</h3>
+          <p>Only true legends can form the sacred R with both hands.</p>
+          <button id="roblox-btn" class="roblox-art-btn" title="Tap for sibling GG!">
+            <img src="./assets/photos/roblox-hands.png" alt="Custom hand-drawn Roblox R made with two hands" />
+          </button>
+          <div id="roblox-toast" class="micro-toast" aria-live="polite">Tap the hands for a Roblox GG!</div>
+        </div>
+
+        <!-- Wish Jar (BirthdayPage inspired) -->
+        <div class="feature-panel jar-panel">
+          <div class="panel-tag">✨ Your 18th Wish Jar</div>
+          <h3>Floating Star Wishes</h3>
+          <p>Pull a sibling promise from the jar or drop your own 18th-year wish inside!</p>
+          <div class="wish-jar-visual" id="wish-jar-visual">
+            <div class="jar-lid"></div>
+            <div class="jar-glass" id="jar-glass">
+              <div class="floating-stars" id="floating-stars"></div>
+              <div class="pulled-wish" id="pulled-wish">Tap below to pull a star ⭐</div>
+            </div>
+          </div>
+          <div class="jar-controls">
+            <button id="pull-wish-btn" class="btn-primary">⭐ Pull a Wish</button>
+          </div>
+          <form id="add-wish-form" class="add-wish-form">
+            <input type="text" id="custom-wish-input" maxlength="90" placeholder="Add your own 18th wish..." required />
+            <button type="submit" class="btn-secondary">Drop In</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Secret "Open When..." Comfort Cards -->
+      <div class="comfort-section">
+        <h3 class="comfort-heading">Secret "Open When..." Comfort Cards 🤫</h3>
+        <p class="comfort-sub">Tap any sealed card to flip it open.</p>
+        <div class="comfort-grid" id="comfort-grid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo Viewer">
+    <button id="lb-close" class="lb-close" aria-label="Close photo">✕</button>
+    <button id="lb-prev" class="lb-nav prev" aria-label="Previous photo">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-caption"></figcaption>
+    </figure>
+    <button id="lb-next" class="lb-nav next" aria-label="Next photo">›</button>
+  </div>
+
+  <footer class="site-footer">
+    <p>Made with ❤️ (and maximum sibling chaos) for <strong>Aishwarya "Mui Phui" Singh</strong>'s 18th Birthday.</p>
+    <small>From Kuchu Puchu, your brother & the whole squad ✨</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
